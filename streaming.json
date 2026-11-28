@@ -889,7 +889,10 @@
   },
   "tt22084616": {
     "titulo": "Spider-Man: Un nuevo día",
-    "plataformas": [],
+    "plataformas": [
+      "Max",
+      "Prime Video"
+    ],
     "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=MX",
     "actualizado": "2026-11-28"
   },
